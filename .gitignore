@@ -1,0 +1,64 @@
+# OJS Configuration & Secrets (never commit real configuration or credentials)
+config.inc.php
+*.secret
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+*credentials*
+
+# Environment Files
+.env
+.env.*
+!.env.example
+
+# Database Dumps & Backups
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sql.zip
+*.dump
+*.bak
+backups/
+backup/
+
+# User Uploads, Manuscripts & Private OJS Files Directory
+ojs-files/
+files/
+uploads/
+public/journals/
+public/site/
+
+# Logs & Usage Statistics
+*.log
+logs/
+scheduledTaskLogs/
+usageStats/
+
+# Cache & Temporary Files
+cache/
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+
+# Dependencies & Build Artifacts
+vendor/
+node_modules/
+lib/pkp/lib/vendor/
+dist/
+build/
+
+# Local IDE & OS Files
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
